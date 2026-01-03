@@ -53,8 +53,7 @@ The application processes raw **hourly campaign data** on the client side, dynam
 - **TypeScript**
 - **React (Hooks & Functional Components)**
 - **Custom SVG rendering**
-- **Tailwind CSS / CSS Modules**
-- **No UI or chart libraries**
+- CSS Modules**
 
 ---
 

@@ -6,16 +6,6 @@ The application processes raw **hourly campaign data** on the client side, dynam
 
 ---
 
-## 🚀 Project Goals
-
-- Demonstrate strong **frontend architecture**
-- Perform **time-series aggregation** without backend assistance
-- Build a **custom charting solution**
-- Maintain performance while processing large datasets
-- Follow professional **Git workflows**
-
----
-
 ## ✨ Features
 
 ### 🔁 Dynamic Data Aggregation

@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📊 Campaign Analytics Dashboard
 
-## Getting Started
+A high-performance **Campaign Analytics Dashboard** built with **Next.js** as part of the **Hapttic Frontend Challenge**.
 
-First, run the development server:
+The application processes raw **hourly campaign data** on the client side, dynamically aggregates it into **Hourly, Daily, Weekly, and Monthly** views, and visualizes performance using a **custom SVG chart** — without relying on chart or UI libraries.
+
+---
+
+## 🚀 Project Goals
+
+- Demonstrate strong **frontend architecture**
+- Perform **time-series aggregation** without backend assistance
+- Build a **custom charting solution**
+- Maintain performance while processing large datasets
+- Follow professional **Git workflows**
+
+---
+
+## ✨ Features
+
+### 🔁 Dynamic Data Aggregation
+- Client-side merging of campaign metadata and hourly metrics
+- Supports **Hourly / Daily / Weekly / Monthly** aggregation
+- Instant updates without page reloads
+- Careful handling of date grouping and boundaries
+
+### 📈 Custom SVG Chart
+- Built from scratch (no chart libraries)
+- Dynamic scaling for X/Y axes
+- Reacts to aggregation changes in real time
+- Visualizes performance over time (Clicks / Revenue)
+
+### 📋 Analytics Table
+- Aggregated rows based on selected timeframe
+- Columns:
+  - Date
+  - Campaigns Active
+  - Total Impressions
+  - Total Clicks
+  - Total Revenue
+- Sortable by **Date** and **Revenue**
+
+### ⚡ Performance
+- Heavy computations memoized using `useMemo`
+- Data processing separated from UI rendering
+- Smooth interaction when switching aggregation levels
+
+---
+
+## 🏗 Architecture
+
+- **Next.js App Router**
+- Pure data-processing utilities
+- Strong **TypeScript typing (strict mode)**
+- Clear separation of logic and presentation
+- Reusable, predictable components
+
+---
+
+## 🛠 Tech Stack
+
+- **Next.js**
+- **TypeScript**
+- **React (Hooks & Functional Components)**
+- **Custom SVG rendering**
+- **Tailwind CSS / CSS Modules**
+- **No UI or chart libraries**
+
+---
+
+## 🔐 Git Workflow
+
+- Fork-based development
+- Feature branch: `feat/campaign-dashboard`
+- **Conventional Commits**
+  - `feat: implement aggregation logic`
+  - `fix: correct weekly bucket calculation`
+  - `refactor: extract svg scaling utilities`
+- Commit history intentionally preserved
+
+---
+
+## ▶️ Running the Project
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

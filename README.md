@@ -4,6 +4,21 @@ A high-performance **Campaign Analytics Dashboard** built with **Next.js** as pa
 
 The application processes raw **hourly campaign data** on the client side, dynamically aggregates it into **Hourly, Daily, Weekly, and Monthly** views, and visualizes performance using a **custom SVG chart** — without relying on chart or UI libraries.
 
+[![Next.js](https://img.shields.io/badge/Next.js-App%20Router-blue?logo=nextdotjs)](https://nextjs.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-Strict-blue?logo=typescript)](https://www.typescriptlang.org)
+[![Frontend](https://img.shields.io/badge/Frontend-Challenge-purple)](#)
+[![License](https://img.shields.io/github/license/giogocadze/campaign-analytics-dashboard)](LICENSE)
+
+---
+
+## 🚀 Featured
+
+- 🔁 **Dynamic data aggregation** (Hourly / Daily / Weekly / Monthly)
+- 📈 **Custom SVG chart** (built from scratch, no chart libraries)
+- 📋 **Sortable analytics table**
+- ⚡ **Performance-optimized client-side processing**
+- 🎨 **Clean, responsive dashboard UI**
+
 ---
 
 ## ✨ Features
@@ -12,13 +27,13 @@ The application processes raw **hourly campaign data** on the client side, dynam
 - Client-side merging of campaign metadata and hourly metrics
 - Supports **Hourly / Daily / Weekly / Monthly** aggregation
 - Instant updates without page reloads
-- Careful handling of date grouping and boundaries
+- Careful handling of time boundaries and grouping logic
 
 ### 📈 Custom SVG Chart
-- Built from scratch (no chart libraries)
-- Dynamic scaling for X/Y axes
-- Reacts to aggregation changes in real time
-- Visualizes performance over time (Clicks / Revenue)
+- Built entirely from scratch (no chart libraries)
+- Dynamic X/Y axis scaling based on dataset range
+- Reacts in real time to aggregation changes
+- Visualizes **Clicks / Revenue** over time
 
 ### 📋 Analytics Table
 - Aggregated rows based on selected timeframe
@@ -32,45 +47,59 @@ The application processes raw **hourly campaign data** on the client side, dynam
 
 ### ⚡ Performance
 - Heavy computations memoized using `useMemo`
-- Data processing separated from UI rendering
-- Smooth interaction when switching aggregation levels
+- Data processing isolated from UI components
+- Smooth UI interaction when switching aggregation levels
 
 ---
 
 ## 🏗 Architecture
 
 - **Next.js App Router**
-- Pure data-processing utilities
+- Pure, reusable **data-processing utilities**
 - Strong **TypeScript typing (strict mode)**
-- Clear separation of logic and presentation
-- Reusable, predictable components
+- Clear separation of **logic vs presentation**
+- Predictable, scalable component structure
 
 ---
 
 ## 🛠 Tech Stack
 
-- **Next.js**
+### Frontend
+- **Next.js (App Router)**
+- **React**
 - **TypeScript**
-- **React (Hooks & Functional Components)**
 - **Custom SVG rendering**
-- CSS Modules**
+- **CSS Modules / Tailwind CSS**
+
+### Data Processing
+- Client-side aggregation logic
+- Time-series grouping utilities
+- Memoized selectors for performance
 
 ---
 
-## 🔐 Git Workflow
+## 📸 Screenshots
 
-- Fork-based development
-- Feature branch: `feat/campaign-dashboard`
-- **Conventional Commits**
-  - `feat: implement aggregation logic`
-  - `fix: correct weekly bucket calculation`
-  - `refactor: extract svg scaling utilities`
-- Commit history intentionally preserved
+> _Screenshots coming soon_
 
 ---
 
-## ▶️ Running the Project
+## ⚙️ Getting Started
+
+1. **Clone the repository**
 
 ```bash
+git clone https://github.com/giogocadze/campaign-analytics-dashboard.git
+cd campaign-analytics-dashboard
+Install dependencies
+
 npm install
+
+
+Run the development server
+
 npm run dev
+
+
+Open http://localhost:3000
+ in your browser

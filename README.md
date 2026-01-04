@@ -77,13 +77,6 @@ The application processes raw **hourly campaign data** on the client side, dynam
 - Memoized selectors for performance
 
 ---
-
-## 📸 Screenshots
-
-> _Screenshots coming soon_
-
----
-
 ## ⚙️ Getting Started
 
 1. **Clone the repository**
